@@ -1,0 +1,15 @@
+-- ⚙️ ตารางตั้งค่ากลางสำหรับแต่ละเมนูย่อย (ปรับเปลี่ยนได้ตามระบบเกม)
+local Config = {
+	SubMenus = {
+		AimLock = false,
+		BringPlayers = false,
+		ColorHighlight = true,
+		Tracers = false,
+	},
+	Colors = {
+		Knife = Color3.fromRGB(255, 60, 60),   -- สีแดง
+		Gun = Color3.fromRGB(60, 140, 255),   -- สีน้ำเงิน
+		None = Color3.fromRGB(255, 255, 255), -- สีขาว
+	},
+	BringDistance = 5,
+}
